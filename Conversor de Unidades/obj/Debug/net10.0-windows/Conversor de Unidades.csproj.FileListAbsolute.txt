@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\bin\Debug\net10.0-windows\Conversor de Unidades.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\bin\Debug\net10.0-windows\Conversor de Unidades.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\bin\Debug\net10.0-windows\Conversor de Unidades.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\bin\Debug\net10.0-windows\Conversor de Unidades.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\bin\Debug\net10.0-windows\Conversor de Unidades.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\refint\Conversor de Unidades.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\Conversor de Unidades.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor de Unidades\obj\Debug\net10.0-windows\ref\Conversor de Unidades.dll

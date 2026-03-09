@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Conversor de Unidades/1.0.0": {
+        "runtime": {
+          "Conversor de Unidades.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Conversor de Unidades/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
